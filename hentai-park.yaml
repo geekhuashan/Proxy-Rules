@@ -136,8 +136,6 @@ payload:
   - DOMAIN-SUFFIX,toranoana.jp
   - DOMAIN-SUFFIX,trace.moe
   - DOMAIN-SUFFIX,tubesafari.com
-  - DOMAIN-SUFFIX,twimg.com
-  - DOMAIN-SUFFIX,twitter.com
   - DOMAIN-SUFFIX,txxx.me
   - DOMAIN-SUFFIX,txxx.tube
   - DOMAIN-SUFFIX,video.dmm.co.jp
@@ -153,7 +151,6 @@ payload:
   - DOMAIN-SUFFIX,wnacg.ru
   - DOMAIN-SUFFIX,wnacg01.link
   - DOMAIN-SUFFIX,wnacg02.link
-  - DOMAIN-SUFFIX,x.com
   - DOMAIN-SUFFIX,xh.partners
   - DOMAIN-SUFFIX,xh.video
   - DOMAIN-SUFFIX,xhamster.com
@@ -167,7 +164,6 @@ payload:
   - DOMAIN-SUFFIX,xvideos.com
   - DOMAIN-SUFFIX,yande.re
   - DOMAIN,adult.contents.fc2.com
-  - DOMAIN,blogger.googleusercontent.com
   - DOMAIN,cam4.firebaseio.com
   - DOMAIN,cam4-1.firebaseio.com
   - DOMAIN,cam4-2.firebaseio.com
@@ -182,9 +178,7 @@ payload:
   - DOMAIN,fc2.com
   - DOMAIN,fgn.cdn.serverable.com
   - DOMAIN,graph.baidu.com
-  - DOMAIN,identitytoolkit.googleapis.com
   - DOMAIN,image.kungal.iloveren.link
-  - DOMAIN,lens.google.com
   - DOMAIN,lk1.supremejav.com
   - DOMAIN,login.wlpc.com
   - DOMAIN,mts.hhjd.mobi
@@ -198,6 +192,5 @@ payload:
   - DOMAIN,ts.zhixunkeji.xyz
   - DOMAIN,tx.doudou520.online
   - DOMAIN,v.rn252.xyz
-  - DOMAIN,www.google.com
   - DOMAIN,www.shorturl.at
   - DOMAIN,yandex.com
