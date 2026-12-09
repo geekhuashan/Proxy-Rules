@@ -1,8 +1,14 @@
 # Google 补充规则；从主配置归并，原业务路由仍走 🔍 谷歌。
 # 放在 agy 进程规则之后、AI 上游规则之前，保留共享存储域名与 Colab 运行时的普通 Google 路由，避免被上游 Gemini.list 的 DOMAIN-KEYWORD,colab 劫持进住宅 ISP。
-# UPDATED: 2026-12-04
+# UPDATED: 2026-12-09
 
 payload:
+  - DOMAIN,google.com
+  - DOMAIN,www.google.com
+  - DOMAIN,google.com.hk
+  - DOMAIN,www.google.com.hk
+  - DOMAIN,play.google.com
+  - DOMAIN,www.gstatic.com
   - DOMAIN,storage.googleapis.com
   - DOMAIN-SUFFIX,colab.research.google.com
   - DOMAIN-SUFFIX,colab.googleusercontent.com
