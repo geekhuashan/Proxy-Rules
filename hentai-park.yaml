@@ -1,10 +1,14 @@
 # Source: twobirdsfly/Hentai-Park, docs/SITES.md and assets/sources at 749344eaa9c5e5093d29899818de495368a336a4
+# Additional gallery sources: fengtingye/hentaipark-sources at ebabe1320f87bc8236082bc360620a27664060ec
+# Shared Blogger and WordPress image hosts retain their existing service routes.
 payload:
   - DOMAIN-SUFFIX,10musume.com
   - DOMAIN-SUFFIX,123av.com
   - DOMAIN-SUFFIX,123av.me
   - DOMAIN-SUFFIX,18comic.vip
   - DOMAIN-SUFFIX,1pondo.tv
+  - DOMAIN-SUFFIX,4khd.com
+  - DOMAIN-SUFFIX,4kup.net
   - DOMAIN-SUFFIX,51cg1.com
   - DOMAIN-SUFFIX,69story.com
   - DOMAIN-SUFFIX,91crdjai.com
@@ -48,6 +52,7 @@ payload:
   - DOMAIN-SUFFIX,ehgt.org
   - DOMAIN-SUFFIX,eporner.com
   - DOMAIN-SUFFIX,eroasmr.com
+  - DOMAIN-SUFFIX,everia.club
   - DOMAIN-SUFFIX,exhentai.org
   - DOMAIN-SUFFIX,fanbox.cc
   - DOMAIN-SUFFIX,fansly.com
@@ -57,6 +62,7 @@ payload:
   - DOMAIN-SUFFIX,fyptt.to
   - DOMAIN-SUFFIX,galgamex.com
   - DOMAIN-SUFFIX,galgamex.net
+  - DOMAIN-SUFFIX,galleryepic.xyz
   - DOMAIN-SUFFIX,gamcore.com
   - DOMAIN-SUFFIX,gelbooru.com
   - DOMAIN-SUFFIX,hanime-cdn.com
@@ -182,8 +188,11 @@ payload:
   - DOMAIN,image.kungal.iloveren.link
   - DOMAIN,lk1.supremejav.com
   - DOMAIN,login.wlpc.com
+  - DOMAIN,miya.fujibox.top
   - DOMAIN,mts.hhjd.mobi
   - DOMAIN,pic.hfdqcn.cn
+  - DOMAIN,reiobox.top
+  - DOMAIN,remu.airibox.top
   - DOMAIN,review.dmm.co.jp
   - DOMAIN,rup4a04-c01.tos-ap-southeast-1.bytepluses.com
   - DOMAIN,rup4a04-c02.tos-cn-hongkong.bytepluses.com
@@ -197,3 +206,4 @@ payload:
   - DOMAIN,vod2.popkontv.hscdn.com
   - DOMAIN,www.shorturl.at
   - DOMAIN,yandex.com
+  - DOMAIN,yuhabox.top
