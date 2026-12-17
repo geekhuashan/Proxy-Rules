@@ -2,6 +2,14 @@ DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,cdninstagram.com
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,museai.com
+DOMAIN-SUFFIX,ecto1.ai
+DOMAIN-SUFFIX,hatch.club
+DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN-SUFFIX,customer.prod.willow606.com
+DOMAIN,node.hatch.one
 DOMAIN,edge-stun.facebook.com
 DOMAIN,genai-hatch-realtime.facebook.com
 DOMAIN,genai-kepler-realtime.facebook.com
