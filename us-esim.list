@@ -1,9 +1,20 @@
-# 美国运营商 eSIM 下发（SM-DP+）及运营商品牌域名，走美国普通节点（不占住宅 ISP 配额）
+# 美国运营商 eSIM 下发（SM-DP+）与 Wi-Fi Calling（AT&T / T-Mobile）规则，走美国普通节点（不占住宅 ISP 配额）
+# 只匹配美国 MCC（310/311/312），避免误伤德国 Vodafone（mcc262）
 # UPDATED: 2026-12-23
 
+# AT&T（覆盖 epdg.epc.att.net / sentitlement2.mobile.att.net / vvm.mobile.att.net / esim.att.net）
 DOMAIN-SUFFIX,att.net
 DOMAIN-SUFFIX,att.com
+# T-Mobile
 DOMAIN-SUFFIX,t-mobile.com
+# 3GPP 美国运营商 ePDG（AT&T mnc410/280、T-Mobile mnc260 等）
+DOMAIN-SUFFIX,mcc310.pub.3gppnetwork.org
+DOMAIN-SUFFIX,mcc311.pub.3gppnetwork.org
+DOMAIN-SUFFIX,mcc312.pub.3gppnetwork.org
+# eSIM SM-DP+ 常见下发服务器
 DOMAIN-SUFFIX,ondemandconnectivity.com
 DOMAIN-SUFFIX,idemia.io
 DOMAIN-SUFFIX,gsma.com
+# AT&T Wi-Fi Calling ePDG 裸 IP 兜底（防止 IPSec UDP 500/4500 不带域名漏掉）
+IP-CIDR,107.116.0.0/14,no-resolve
+IP-CIDR,107.120.0.0/13,no-resolve
