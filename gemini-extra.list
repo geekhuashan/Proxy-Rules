@@ -1,6 +1,6 @@
 # Gemini / AI Studio / Google OAuth / Vertex AI 补充，走 ✨ Gemini。
 # accounts/oauth 与 Vertex 为共享 Google 服务，采用固定归属，不代表 Gemini 独占。
-# UPDATED: 2026-10-13
+# UPDATED: 2026-12-23
 
 DOMAIN-SUFFIX,gemini-api-docs-mcp.dev
 DOMAIN,accounts.google.com
@@ -11,6 +11,7 @@ DOMAIN,aiplatform.googleapis.com
 
 # 当前官网页面的后端、静态资源及移动深链：https://gemini.google.com/ https://aistudio.google.com/
 DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,robinfrontend-pa.googleapis.com
 DOMAIN,gemini.gstatic.com
 DOMAIN,gemini.app.google
 DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
