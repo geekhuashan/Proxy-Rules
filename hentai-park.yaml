@@ -1,6 +1,6 @@
 # Source: twobirdsfly/Hentai-Park, docs/SITES.md and assets/sources at 749344eaa9c5e5093d29899818de495368a336a4
 # Additional gallery sources: fengtingye/hentaipark-sources at ebabe1320f87bc8236082bc360620a27664060ec
-# Shared Blogger and WordPress image hosts retain their existing service routes.
+# Shared Blogger, WordPress and Telegram domains use their service routes.
 payload:
   - DOMAIN-SUFFIX,10musume.com
   - DOMAIN-SUFFIX,123av.com
@@ -134,9 +134,6 @@ payload:
   - DOMAIN-SUFFIX,strpst.com
   - DOMAIN-SUFFIX,supjav.com
   - DOMAIN-SUFFIX,swag.live
-  - DOMAIN-SUFFIX,t.me
-  - DOMAIN-SUFFIX,telegram.me
-  - DOMAIN-SUFFIX,telesco.pe
   - DOMAIN-SUFFIX,theyarehuge.com
   - DOMAIN-SUFFIX,thumbzilla.com
   - DOMAIN-SUFFIX,tik.porn
@@ -150,7 +147,6 @@ payload:
   - DOMAIN-SUFFIX,vid-xm.com
   - DOMAIN-SUFFIX,videopornl.com
   - DOMAIN-SUFFIX,videotxxx.com
-  - DOMAIN-SUFFIX,web.telegram.org
   - DOMAIN-SUFFIX,wn001.cfd
   - DOMAIN-SUFFIX,wn002.cfd
   - DOMAIN-SUFFIX,wn10.cfd
