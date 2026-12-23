@@ -11,5 +11,6 @@ payload:
   - DOMAIN-SUFFIX,accountscenter.facebook.com
   - DOMAIN-SUFFIX,accountscenter.instagram.com
   - DOMAIN,login.facebook.com
+  - DOMAIN,gateway.facebook.com
   - DOMAIN,secure.facebook.com
   - DOMAIN,auth.oculus.com
