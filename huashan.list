@@ -1,5 +1,5 @@
 # 个人学校、支付及通用工具规则；AI 和 Meta 业务已迁入各自规则集。
-# UPDATED: 2026-10-27
+# UPDATED: 2026-12-23
 
 DOMAIN-SUFFIX,csun.edu
 DOMAIN-SUFFIX,ucla.edu
@@ -14,3 +14,4 @@ DOMAIN-SUFFIX,stripe.com
 DOMAIN-SUFFIX,stripecdn.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,open-vsx.org
+DOMAIN-SUFFIX,redpocket.com

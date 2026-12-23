@@ -1,0 +1,9 @@
+# 美国运营商 eSIM 下发（SM-DP+）及运营商品牌域名，走美国普通节点（不占住宅 ISP 配额）
+# UPDATED: 2026-12-23
+
+DOMAIN-SUFFIX,att.net
+DOMAIN-SUFFIX,att.com
+DOMAIN-SUFFIX,t-mobile.com
+DOMAIN-SUFFIX,ondemandconnectivity.com
+DOMAIN-SUFFIX,idemia.io
+DOMAIN-SUFFIX,gsma.com
