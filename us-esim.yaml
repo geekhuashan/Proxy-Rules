@@ -5,6 +5,7 @@
 payload:
   # AT&T（覆盖 epdg.epc.att.net / sentitlement2.mobile.att.net / vvm.mobile.att.net / esim.att.net）
   - DOMAIN-SUFFIX,att.net
+  - DOMAIN,epdg.epc.att-idns.net
   - DOMAIN-SUFFIX,att.com
   # T-Mobile
   - DOMAIN-SUFFIX,t-mobile.com
