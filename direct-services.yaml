@@ -42,3 +42,7 @@ payload:
   - DOMAIN-SUFFIX,wise.design
   - DOMAIN-SUFFIX,wise.jobs
   - DOMAIN-SUFFIX,wiseconnect.io
+
+  # 国内字节组件，优先于 TikTok 共享域名规则
+  - DOMAIN,is.snssdk.com
+  - DOMAIN,settings.ttwebview.com

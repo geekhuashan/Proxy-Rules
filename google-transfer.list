@@ -1,0 +1,16 @@
+# Google Cloud Storage 对象、存储桶、浏览器下载及兼容端点
+DOMAIN-SUFFIX,storage.googleapis.com
+DOMAIN,storage.cloud.google.com
+DOMAIN,storage.mtls.googleapis.com
+DOMAIN,storage.mtls.cloud.google.com
+DOMAIN,content-storage.googleapis.com
+DOMAIN,storage-download.googleapis.com
+DOMAIN,storage-upload.googleapis.com
+
+# Colab 笔记本、运行时和数据传输
+DOMAIN-SUFFIX,colab.research.google.com
+DOMAIN-SUFFIX,colab.googleusercontent.com
+DOMAIN-SUFFIX,colab.clients6.google.com
+DOMAIN-SUFFIX,colab.googleapis.com
+DOMAIN-SUFFIX,colab.google
+DOMAIN-SUFFIX,colab.dev

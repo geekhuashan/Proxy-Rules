@@ -1,0 +1,6 @@
+payload:
+  # Apple 身份服务、商店与地图补充
+  - DOMAIN,pds-init.ess.apple.com
+  - DOMAIN,partiality.itunes.apple.com
+  - DOMAIN,gspe19-ssl.ls.apple.com
+  - DOMAIN,gspe19-2-ssl.ls.apple.com

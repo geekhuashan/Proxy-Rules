@@ -1,0 +1,18 @@
+# Signal 通信与分享链接
+DOMAIN-SUFFIX,signal.org
+DOMAIN-SUFFIX,signal.art
+DOMAIN-SUFFIX,signal.group
+DOMAIN-SUFFIX,signal.link
+DOMAIN-SUFFIX,signal.me
+DOMAIN-SUFFIX,signal.tube
+
+# Tor Project 官网
+DOMAIN-SUFFIX,torproject.org
+
+# LinkedIn 国际站、静态资源和短链
+DOMAIN-SUFFIX,linkedin.com
+DOMAIN-SUFFIX,licdn.com
+DOMAIN-SUFFIX,lnkd.in
+
+# Safari 安全浏览令牌
+DOMAIN,token.safebrowsing.apple
