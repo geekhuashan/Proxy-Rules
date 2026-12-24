@@ -1,5 +1,5 @@
-# 国内服务与 Parsec 直连规则；从主配置归并，原业务路由不变。
-# UPDATED: 2026-10-02
+# 指定服务直连规则
+# UPDATED: 2026-12-24
 
 payload:
   # Kimi / Moonshot
@@ -17,3 +17,28 @@ payload:
 
 # AIHubMix 聚合 API，保留原直连策略。
   - DOMAIN-SUFFIX,aihubmix.com
+
+  # Wise / TransferWise 账户、支付、API 与短链接
+  - DOMAIN-SUFFIX,wise.com
+  - DOMAIN-SUFFIX,transferwise.com
+  - DOMAIN-SUFFIX,wi.se
+  - DOMAIN-SUFFIX,wise-sandbox.com
+  - DOMAIN-SUFFIX,wiseturkiye.com.tr
+  - DOMAIN-SUFFIX,transferwiseturkiye.com.tr
+  - DOMAIN-SUFFIX,envoy.tw.ee
+  - DOMAIN,df.tw.ee
+
+  # Wise App 跳转、登录验证、头像与网页资源
+  - DOMAIN,wise-app.sng.link
+  - DOMAIN,api.moscwise.com
+  - DOMAIN,tw-avatar.s3.eu-central-1.amazonaws.com
+  - DOMAIN,daw291njkc3ao.cloudfront.net
+  - DOMAIN,dq8dwmysp7hk1.cloudfront.net
+  - DOMAIN,d2dgj1jjqgsb96.cloudfront.net
+  - DOMAIN,wise.navattic.com
+  - DOMAIN,transferwise.github.io
+
+  # Wise 设计、招聘与活动
+  - DOMAIN-SUFFIX,wise.design
+  - DOMAIN-SUFFIX,wise.jobs
+  - DOMAIN-SUFFIX,wiseconnect.io
